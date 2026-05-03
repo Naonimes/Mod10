@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Ngoding\\TP_MODUL10_103022400061\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{55D4B699-E28F-4926-BB79-0212439108D0}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|c:\\ngoding\\tp_modul10_103022400061\\tp_modul10_103022400061\\tp_modul10_103022400061.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{55D4B699-E28F-4926-BB79-0212439108D0}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|solutionrelative:tp_modul10_103022400061\\tp_modul10_103022400061.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|c:\\ngoding\\tp_modul10_103022400061\\tp_modul10_103022400061\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|solutionrelative:tp_modul10_103022400061\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{55D4B699-E28F-4926-BB79-0212439108D0}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|c:\\ngoding\\tp_modul10_103022400061\\tp_modul10_103022400061\\tp_modul10_103022400061.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{55D4B699-E28F-4926-BB79-0212439108D0}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|solutionrelative:tp_modul10_103022400061\\tp_modul10_103022400061.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|c:\\ngoding\\tp_modul10_103022400061\\tp_modul10_103022400061\\tp_modul10_103022400061.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|solutionrelative:tp_modul10_103022400061\\tp_modul10_103022400061.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|c:\\ngoding\\tp_modul10_103022400061\\tp_modul10_103022400061\\tp_modul10_103022400061.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|solutionrelative:tp_modul10_103022400061\\tp_modul10_103022400061.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|c:\\ngoding\\tp_modul10_103022400061\\tp_modul10_103022400061\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|solutionrelative:tp_modul10_103022400061\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|c:\\ngoding\\tp_modul10_103022400061\\tp_modul10_103022400061\\controllers\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E33EC33F-7331-2336-CE7A-AF5667528FB6}|TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj|solutionrelative:tp_modul10_103022400061\\controllers\\filmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,6 +35,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022400061\\Program.cs",
+              "ToolTip": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\Program.cs",
+              "RelativeToolTip": "TP_MODUL10_103022400061\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T11:13:51.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FilmController.cs",
+              "DocumentMoniker": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\Controllers\\FilmController.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022400061\\Controllers\\FilmController.cs",
+              "ToolTip": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\Controllers\\FilmController.cs",
+              "RelativeToolTip": "TP_MODUL10_103022400061\\Controllers\\FilmController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T11:00:36.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Film.cs",
+              "DocumentMoniker": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\Film.cs",
+              "RelativeDocumentMoniker": "TP_MODUL10_103022400061\\Film.cs",
+              "ToolTip": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\Film.cs",
+              "RelativeToolTip": "TP_MODUL10_103022400061\\Film.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T10:57:46.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "TP_MODUL10_103022400061.http",
               "DocumentMoniker": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061.http",
               "RelativeDocumentMoniker": "TP_MODUL10_103022400061\\TP_MODUL10_103022400061.http",
@@ -35,8 +86,8 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TP_MODUL10_103022400061",
+              "DocumentIndex": 2,
+              "Title": "TP_MODUL10_103022400061.csproj",
               "DocumentMoniker": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj",
               "RelativeDocumentMoniker": "TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj",
               "ToolTip": "C:\\Ngoding\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061\\TP_MODUL10_103022400061.csproj",
